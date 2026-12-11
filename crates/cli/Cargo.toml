@@ -8,4 +8,3 @@ name = "vela"
 path = "src/main.rs"
 
 [dependencies]
-core = { path = "../core/" }
