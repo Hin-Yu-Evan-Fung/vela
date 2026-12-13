@@ -1,5 +1,6 @@
 #![forbid(unsafe_code)]
 
+pub mod tables;
 mod types;
 mod utils;
 
